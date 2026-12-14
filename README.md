@@ -55,7 +55,3 @@ See [CHANGELOG.md](CHANGELOG.md) for the full list of features and system detail
 ## License
 
 Proprietary. All rights reserved. See [LICENSE](LICENSE).
-
-## Developer
-
-**lanaakanpro**
