@@ -1,8 +1,8 @@
 # Changelog
 
-**Product:** 8-Ball / 9-Ball Pool System for Roblox (Luau)
-**Developer:** [Grimkithh](https://www.roblox.com/users/389011454/profile)
-**Map Demo:** [[Asset] 8 Ball Pool](https://www.roblox.com/games/140430878199823/8-Ball-Pool)
+**Product:** 8-Ball / 9-Ball Pool System for Roblox (Luau)\
+**Developer:** [Grimkithh](https://www.roblox.com/users/389011454/profile)\
+**Map Demo:** [[Asset] 8 Ball Pool](https://www.roblox.com/games/140430878199823/8-Ball-Pool)\
 **Community:** [Grimverse Studio](https://www.roblox.com/communities/413449720/Grimverse-Studio#!/about)
 
 ## Current State (audited 13 December 2026)
