@@ -3,6 +3,7 @@
 A plug-and-play billiard system written in Luau, with WPA/BCA-style rules for **8-Ball** and **9-Ball**.
 
 **Map Demo:** [[Asset] 8 Ball Pool](https://www.roblox.com/games/140430878199823/8-Ball-Pool)
+
 **Community:** [Grimverse Studio](https://www.roblox.com/communities/413449720/Grimverse-Studio#!/about)
 
 ## Features
